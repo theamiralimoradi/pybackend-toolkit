@@ -1,5 +1,7 @@
 # PyBackend Toolkit
 
+![Project overview](docs/PROJECT_VISUAL.svg)
+
 [![CI](https://github.com/theamiralimoradi/pybackend-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/theamiralimoradi/pybackend-toolkit/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
