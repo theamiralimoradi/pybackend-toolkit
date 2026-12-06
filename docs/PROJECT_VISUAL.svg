@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">PyBackend Toolkit feature overview</title>
+<desc id="desc">Three framework-neutral Python backend utilities: immutable settings, in-memory pagination and operation results.</desc>
+<rect width="1200" height="620" rx="28" fill="#101827"/>
+<text x="60" y="76" fill="#fff" font-family="Arial,sans-serif" font-size="38" font-weight="700">PyBackend Toolkit</text>
+<text x="60" y="118" fill="#a9b8ce" font-family="Arial,sans-serif" font-size="19">Small, framework-neutral building blocks for Python backend services</text>
+<g font-family="Arial,sans-serif">
+<rect x="60" y="185" width="330" height="300" rx="20" fill="#172b47" stroke="#4b83bd" stroke-width="2"/>
+<circle cx="225" cy="260" r="44" fill="#244f7b"/><text x="225" y="272" text-anchor="middle" fill="#fff" font-size="34">⚙</text>
+<text x="225" y="345" text-anchor="middle" fill="#fff" font-size="27" font-weight="700">Settings</text>
+<text x="225" y="386" text-anchor="middle" fill="#c6d6e8" font-size="17">APP_NAME · APP_ENV · DEBUG</text>
+<text x="225" y="420" text-anchor="middle" fill="#c6d6e8" font-size="16">Immutable environment config</text>
+<rect x="435" y="185" width="330" height="300" rx="20" fill="#172b47" stroke="#4b83bd" stroke-width="2"/>
+<circle cx="600" cy="260" r="44" fill="#244f7b"/><text x="600" y="272" text-anchor="middle" fill="#fff" font-size="34">≡</text>
+<text x="600" y="345" text-anchor="middle" fill="#fff" font-size="27" font-weight="700">Pagination</text>
+<text x="600" y="386" text-anchor="middle" fill="#c6d6e8" font-size="17">paginate(items, page, page_size)</text>
+<text x="600" y="420" text-anchor="middle" fill="#c6d6e8" font-size="16">Validated in-memory pages</text>
+<rect x="810" y="185" width="330" height="300" rx="20" fill="#172b47" stroke="#4b83bd" stroke-width="2"/>
+<circle cx="975" cy="260" r="44" fill="#244f7b"/><text x="975" y="272" text-anchor="middle" fill="#fff" font-size="34">✓</text>
+<text x="975" y="345" text-anchor="middle" fill="#fff" font-size="27" font-weight="700">Operation Results</text>
+<text x="975" y="386" text-anchor="middle" fill="#c6d6e8" font-size="17">ok(data) · fail(error)</text>
+<text x="975" y="420" text-anchor="middle" fill="#c6d6e8" font-size="16">Framework-neutral outcomes</text>
+</g>
+<text x="60" y="550" fill="#86efac" font-family="Arial,sans-serif" font-size="19">Python 3.10+  ·  No runtime dependencies  ·  Early alpha</text>
+</svg>
